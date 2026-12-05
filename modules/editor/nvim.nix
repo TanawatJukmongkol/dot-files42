@@ -1,5 +1,6 @@
 # Neovim (LazyVim). Plugins, lazy-lock.json and lazyvim.json are kept in
-# ~/.local/share/nvim, since ~/.config/nvim is read-only.
+# ~/.local/share/nvim, since the config is read-only: homeless-mgr builds it
+# into the nvim command (see programs.neovim.wrap), and ~/.config/nvim is unused.
 #
 # Colours: mini.base16 with the Stylix scheme (modules/style/stylix.nix),
 # applied after LazyVim has loaded (LazyVim's own colorscheme is turned off in

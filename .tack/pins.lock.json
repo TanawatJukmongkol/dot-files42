@@ -35,9 +35,9 @@
     "type": "git",
     "url": "file:///home/tjukmong/Project/homeless-mgr",
     "ref": "HEAD",
-    "rev": "e74bf46b0fce66bad359c6e04faf78a3239c9ae1",
-    "narHash": "sha256-qj0/tiB2awffUXrmJhp3hO/Zap06ARbW2BgkUhiPHPs=",
-    "lastModified": 1796435898
+    "rev": "ce3285fad3b82f95105c65e4fe497488942b26c5",
+    "narHash": "sha256-asF7FQvO4zvo5tNMm5b6QMfMdcbhvRQ1+AF0GAd1wNA=",
+    "lastModified": 1796437787
   },
   "import-tree": {
     "type": "github",
