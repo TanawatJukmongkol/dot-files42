@@ -52,18 +52,18 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
-    "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
-    "lastModified": 1796214477,
+    "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
+    "narHash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo=",
+    "lastModified": 1796369363,
     "public": true
   },
   "pkg42": {
     "type": "github",
     "owner": "TanawatJukmongkol",
     "repo": "pkg42",
-    "rev": "d065706a07e39eaf5b363b5a4ae1a954d0206585",
-    "narHash": "sha256-7yrJ+BsexFR2rlRQb5bVMGDQ4HvOd+a5TyxumBvo/iE=",
-    "lastModified": 1796426742,
+    "rev": "32107d5f7e29ab86ef3890cb1e8bcab089004013",
+    "narHash": "sha256-I9ZLl5O+B/2SBMbbn4bBpdSnD8L34TcG3MVPkiKDh4I=",
+    "lastModified": 1796436348,
     "public": true
   },
   "tack": {
@@ -80,9 +80,9 @@
     "type": "github",
     "owner": "youwen5",
     "repo": "zen-browser-flake",
-    "rev": "d977f6f84ea96047a42ec6d9371725b401dfe856",
-    "narHash": "sha256-6UScNUdrmCbWPHxJwKEn1/WqkbwHlRTWxAjHaEs4EnY=",
-    "lastModified": 1796050398,
+    "rev": "93016ca038d9ff498bb91bea4eb4325dd595b974",
+    "narHash": "sha256-G2gttQRZUK4T3C/25BCwo/Iu11OWDW0SKyQqr8CyLvQ=",
+    "lastModified": 1796475295,
     "public": true
   }
 }

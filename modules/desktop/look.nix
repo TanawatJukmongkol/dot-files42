@@ -5,6 +5,7 @@
 #                                into the other two, so all three are kept)
 #   assets/icons/Anya-Melfissa-v2, Firefly   cursor themes (Anya is used)
 #   assets/backgrounds           wallpapers (~/.local/share/backgrounds)
+#   assets/face.gif              user picture (~/.face, read by GDM/AccountsService)
 #
 # GNOME Shell and the host's GTK apps run outside pkg42's view, so homeless
 # cannot mount these: `gnome-style` copies them into the real home
@@ -64,6 +65,7 @@
           done
         done
         ${rsync} ${assets}/backgrounds/ "$HOME/.local/share/backgrounds/"
+        ${rsync} ${assets}/face.gif "$HOME/.face"
         if [ -n "$(${rsync} --ignore-existing --out-format=%n ${fonts}/ "$HOME/.fonts/")" ]; then
           /usr/bin/fc-cache -f "$HOME/.fonts"
         fi
