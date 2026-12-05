@@ -1,0 +1,4 @@
+Host lfs
+  HostName localhost
+  User lfs
+  Port 2222

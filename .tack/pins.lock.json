@@ -1,0 +1,88 @@
+{
+  "$declared": {
+    "base16-schemes": "github:tinted-theming/schemes",
+    "flake-parts": "github:hercules-ci/flake-parts",
+    "homeless": "git+file:///home/tjukmong/Project/homeless-mgr",
+    "import-tree": "github:vic/import-tree",
+    "nixpkgs": "github:NixOS/nixpkgs/nixos-26.05",
+    "pkg42": "github:TanawatJukmongkol/pkg42",
+    "tack": "github:manic-systems/tack",
+    "zen-browser": "github:youwen5/zen-browser-flake"
+  },
+  "base16-schemes": {
+    "type": "github",
+    "owner": "tinted-theming",
+    "repo": "schemes",
+    "rev": "6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6",
+    "narHash": "sha256-aN2/dKjE+lLJN/2z+igmUU17+df9ayfnqeqQqQsw80E=",
+    "lastModified": 1796070747,
+    "archive": {
+      "hash": "sha256-8fxJpRaanyhW0cyc4Gb1sTPBjNiuRqQCbX2FOhURWJI=",
+      "outHash": "sha256-eEvAZq9E2NCZiJpPRAFQwgVzIMBdlXKPTYPV5QotlYo="
+    },
+    "public": true
+  },
+  "flake-parts": {
+    "type": "github",
+    "owner": "hercules-ci",
+    "repo": "flake-parts",
+    "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+    "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+    "lastModified": 1796169493,
+    "public": true
+  },
+  "homeless": {
+    "type": "git",
+    "url": "file:///home/tjukmong/Project/homeless-mgr",
+    "ref": "HEAD",
+    "rev": "e74bf46b0fce66bad359c6e04faf78a3239c9ae1",
+    "narHash": "sha256-qj0/tiB2awffUXrmJhp3hO/Zap06ARbW2BgkUhiPHPs=",
+    "lastModified": 1796435898
+  },
+  "import-tree": {
+    "type": "github",
+    "owner": "vic",
+    "repo": "import-tree",
+    "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+    "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
+    "lastModified": 1788467110,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
+    "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
+    "lastModified": 1796214477,
+    "public": true
+  },
+  "pkg42": {
+    "type": "github",
+    "owner": "TanawatJukmongkol",
+    "repo": "pkg42",
+    "rev": "d065706a07e39eaf5b363b5a4ae1a954d0206585",
+    "narHash": "sha256-7yrJ+BsexFR2rlRQb5bVMGDQ4HvOd+a5TyxumBvo/iE=",
+    "lastModified": 1796426742,
+    "public": true
+  },
+  "tack": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "tack",
+    "rev": "c13fa67a332494eb085c39b284a0766383fd6064",
+    "narHash": "sha256-b4cnnIxID/tmXyRJsAecDzMNky9jHiXsN7rNgAJ8Vg0=",
+    "lastModified": 1796270030,
+    "archive": null,
+    "public": true
+  },
+  "zen-browser": {
+    "type": "github",
+    "owner": "youwen5",
+    "repo": "zen-browser-flake",
+    "rev": "d977f6f84ea96047a42ec6d9371725b401dfe856",
+    "narHash": "sha256-6UScNUdrmCbWPHxJwKEn1/WqkbwHlRTWxAjHaEs4EnY=",
+    "lastModified": 1796050398,
+    "public": true
+  }
+}

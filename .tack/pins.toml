@@ -1,0 +1,49 @@
+# tack pins for the pkg42 profile. Edit by hand or with `tack add` / `tack rm`.
+# Nix reads pins.lock.json; this file drives `tack update`.
+#
+#   tack update            relock everything, then `pkg sync`
+#   tack update pkg42      upgrade pkg42 only (was `pkg update pkg42`)
+#   tack look              what `tack update` would change
+
+[shorturls]
+gh = "github:{path}"
+
+[tack]
+recomposable = false
+
+# Every flake pin that has a nixpkgs/nixpkgs-lib input gets ours.
+[all_follow]
+nixpkgs = ["nixpkgs"]
+
+[inputs.nixpkgs]
+url = "github:NixOS/nixpkgs/nixos-26.05"
+
+# The module system for the dendritic layout: every file in modules/ is a
+# flake-parts module, loaded by import-tree.
+[inputs.flake-parts]
+url     = "gh:hercules-ci/flake-parts"
+follows = { nixpkgs-lib = "nixpkgs" }
+
+[inputs.import-tree]
+url = "gh:vic/import-tree"
+
+# pkg42 itself.
+[inputs.pkg42]
+url = "gh:TanawatJukmongkol/pkg42"
+
+# Dotfiles and app state through overlays. Local repo: commit there, then
+# `tack update homeless`.
+[inputs.homeless]
+url = "git+file:///home/tjukmong/Project/homeless-mgr"
+
+# tack's own source: built with our nixpkgs, see modules/packages/tack.nix.
+[inputs.tack]
+url  = "gh:manic-systems/tack"
+type = "fetch"
+
+[inputs.zen-browser]
+url = "gh:youwen5/zen-browser-flake"
+
+[inputs.base16-schemes]
+url = "gh:tinted-theming/schemes"
+type = "fetch"

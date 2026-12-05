@@ -1,0 +1,169 @@
+[/]
+disable-user-extensions=false
+disabled-extensions=['lockscreen@42network.org', 'launch-new-instance@gnome-shell-extensions.gcampax.github.com', 'blur-my-shell@aunetx']
+enabled-extensions=['alternate-tab@gnome-shell-extensions.gcampax.github.com', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'desktop-icons@csoriano', 'LogOutButton@kyle.aims.ac.za', 'drive-menu@gnome-shell-extensions.gcampax.github.com', 'dash-to-panel@jderose9.github.com', 'x11gestures@joseexposito.github.io', 'apps-menu@gnome-shell-extensions.gcampax.github.com', 'dash-to-dock@micxgx.gmail.com', 'desktopicons-neo@darkdemon', 'instantworkspaceswitcher@amalantony.net', 'places-menu@gnome-shell-extensions.gcampax.github.com', 'ubuntu-appindicators@ubuntu.com', 'ding@rastersoft.com', 'rounded-window-corners@yilozt', 'pop-shell@system76.com', 'sound-output-device-chooser@kgshank.net', 'workspace-indicator@gnome-shell-extensions.gcampax.github.com', 'unite@hardpixel.eu', 'screenshot-window-sizer@gnome-shell-extensions.gcampax.github.com', 'native-window-placement@gnome-shell-extensions.gcampax.github.com', 'pano@elhan.io', 'clipboard-indicator@tudmotu.com', 'search-light@icedman.github.com']
+favorite-apps=['org.gnome.Nautilus.desktop', 'com.mitchellh.ghostty.desktop', 'zen.desktop', 'vesktop.desktop', 'virt-manager.desktop']
+remember-mount-password=false
+
+[extensions/blur-my-shell]
+brightness=0.72999999999999998
+
+[extensions/blur-my-shell/applications]
+blur=true
+blur-on-overview=false
+brightness=1.0
+customize=true
+enable-all=false
+opacity=255
+sigma=7
+whitelist=['kitty', 'zen']
+
+[extensions/blur-my-shell/panel]
+blur=false
+brightness=0.68999999999999995
+customize=true
+noise-amount=0.01
+noise-lightness=0.070000000000000007
+override-background=false
+sigma=11
+
+[extensions/blur-my-shell/window-list]
+customize=false
+
+[extensions/clipboard-indicator]
+clear-history=['<Shift>BackSpace']
+next-entry=@as []
+prev-entry=@as []
+toggle-menu=['<Super>v']
+
+[extensions/dash-to-dock]
+autohide-in-fullscreen=true
+dash-max-icon-size=64
+dock-fixed=true
+dock-position='BOTTOM'
+intellihide=false
+intellihide-mode='MAXIMIZED_WINDOWS'
+require-pressure-to-show=false
+
+[extensions/dash-to-panel]
+animate-appicon-hover-animation-extent={'RIPPLE': 4, 'PLANK': 4, 'SIMPLE': 1}
+appicon-margin=1
+appicon-padding=8
+available-monitors=[0]
+dot-color-1='#5294e2'
+dot-color-2='#5294e2'
+dot-color-3='#5294e2'
+dot-color-4='#5294e2'
+dot-color-override=false
+dot-color-unfocused-1='#5294e2'
+dot-color-unfocused-2='#5294e2'
+dot-color-unfocused-3='#5294e2'
+dot-color-unfocused-4='#5294e2'
+dot-position='BOTTOM'
+dot-style-focused='CILIORA'
+dot-style-unfocused='CILIORA'
+focus-highlight=true
+focus-highlight-color='#eeeeee'
+hide-overview-on-startup=true
+hotkeys-overlay-combo='TEMPORARILY'
+intellihide=false
+isolate-monitors=true
+isolate-workspaces=true
+leftbox-padding=-1
+location-clock='STATUSRIGHT'
+panel-anchors='{"0":"MIDDLE"}'
+panel-element-positions='{"0":[{"element":"showAppsButton","visible":true,"position":"stackedTL"},{"element":"activitiesButton","visible":false,"position":"stackedTL"},{"element":"leftBox","visible":false,"position":"stackedTL"},{"element":"taskbar","visible":true,"position":"stackedTL"},{"element":"centerBox","visible":true,"position":"stackedBR"},{"element":"rightBox","visible":true,"position":"stackedBR"},{"element":"dateMenu","visible":true,"position":"stackedBR"},{"element":"systemMenu","visible":true,"position":"stackedBR"},{"element":"desktopButton","visible":true,"position":"stackedBR"}]}'
+panel-lengths='{"0":100}'
+panel-positions='{"0":"TOP"}'
+panel-size=48
+panel-sizes='{"0":48}'
+primary-monitor=0
+scroll-icon-action='NOTHING'
+scroll-panel-action='NOTHING'
+show-apps-icon-file='/home/tjukmong/Pictures/Memes/lwin40jykkr71.gif'
+status-icon-padding=-1
+taskbar-position='LEFTPANEL'
+trans-panel-opacity=0.35000000000000003
+trans-use-custom-bg=false
+trans-use-custom-opacity=true
+trans-use-dynamic-opacity=false
+tray-padding=-1
+window-preview-title-position='TOP'
+
+[extensions/pano]
+keep-search-entry=true
+show-indicator=false
+
+[extensions/pop-shell]
+active-hint=true
+active-hint-border-radius=uint32 12
+gap-inner=uint32 6
+gap-outer=uint32 6
+hint-color-rgba='rgb(108,111,122)'
+mouse-cursor-focus-location=uint32 4
+search=['<Super>space']
+smart-gaps=false
+snap-to-grid=false
+tile-by-default=true
+toggle-floating=['<Super>f']
+
+[extensions/rounded-window-corners]
+custom-rounded-corner-settings=@a{sv} {}
+global-rounded-corner-settings={'padding': <{'left': <uint32 1>, 'right': <uint32 1>, 'top': <uint32 1>, 'bottom': <uint32 1>}>, 'keep_rounded_corners': <{'maximized': <false>, 'fullscreen': <false>}>, 'border_radius': <uint32 12>, 'smoothing': <uint32 0>}
+settings-version=uint32 5
+
+[extensions/search-light]
+blur-brightness=0.59999999999999998
+blur-sigma=30.0
+entry-font-size=1
+monitor-count=1
+popup-at-cursor-monitor=true
+scale-height=0.10000000000000001
+scale-width=0.10000000000000001
+shortcut-search=['<Super>space']
+show-panel-icon=false
+
+[extensions/system-monitor]
+battery-display=false
+center-display=true
+compact-display=true
+cpu-individual-cores=false
+cpu-show-text=true
+freq-display=false
+gpu-display=false
+memory-display=false
+move-clock=false
+show-tooltip=false
+
+[extensions/tilingshell]
+enable-autotiling=true
+last-version-name-installed='16.4'
+layouts-json='[{"id":"Layout 1","tiles":[{"x":0,"y":0,"width":0.22,"height":0.5,"groups":[1,2]},{"x":0,"y":0.5,"width":0.22,"height":0.5,"groups":[1,2]},{"x":0.22,"y":0,"width":0.56,"height":1,"groups":[2,3]},{"x":0.78,"y":0,"width":0.22,"height":0.5,"groups":[3,4]},{"x":0.78,"y":0.5,"width":0.22,"height":0.5,"groups":[3,4]}]},{"id":"Layout 2","tiles":[{"x":0,"y":0,"width":0.22,"height":1,"groups":[1]},{"x":0.22,"y":0,"width":0.56,"height":1,"groups":[1,2]},{"x":0.78,"y":0,"width":0.22,"height":1,"groups":[2]}]},{"id":"Layout 3","tiles":[{"x":0,"y":0,"width":0.33,"height":1,"groups":[1]},{"x":0.33,"y":0,"width":0.67,"height":1,"groups":[1]}]},{"id":"Layout 4","tiles":[{"x":0,"y":0,"width":0.67,"height":1,"groups":[1]},{"x":0.67,"y":0,"width":0.33,"height":1,"groups":[1]}]}]'
+overridden-settings='{}'
+selected-layouts=[['Layout 1'], ['Layout 1']]
+
+[extensions/unite]
+extend-left-box=true
+hide-window-titlebars='always'
+
+[extensions/user-theme]
+name='Juno-ocean'
+
+[extentions/dash-to-dock]
+animate-show-apps=true
+apply-custom-theme=true
+autohide=false
+click-action='previews'
+dock-fixed=true
+show-apps-at-top=false
+
+[keybindings]
+focus-active-notification=@as []
+open-application-menu=@as []
+screenshot=['<Shift>Eject']
+switch-to-application-1=@as []
+switch-to-application-2=@as []
+switch-to-application-3=@as []
+switch-to-application-4=@as []
+toggle-message-tray=['<Super>n']
+toggle-overview=@as []
